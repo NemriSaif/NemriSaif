@@ -34,12 +34,14 @@ National Engineering Degree in Computer Science (M.Sc. equivalent, 5-year progra
 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
-| **CodeSage** | AI-powered GitHub repository analyzer with tech-stack detection, ESLint quality and Semgrep security scans, and an interactive Gemini chat over the codebase. | Next.js, NestJS, TypeScript, Prisma, Gemini | [Repo](https://github.com/NemriSaif/CodeSage) &middot; [Case study](https://saifnemri.me/work/codesage) |
-| **EduConnect** | Mobile education platform with AI recommendations and blockchain credential verification. | React Native, Node.js, MongoDB | [Repo](https://github.com/NemriSaif/educonnect) &middot; [Case study](https://saifnemri.me/work/educonnect) |
-| **JninaTech** | Offline-first PWA for large-scale field operations: work sites, fleet, fuel, and inventory, with role-based dashboards. | Next.js, NestJS, MongoDB, PWA | [Repo](https://github.com/NemriSaif/PWA) &middot; [Case study](https://saifnemri.me/work/jninatech) |
-| **StonkMarket** | Meme-investment platform with community voting and JWT/Auth0 auth. | MERN, JWT, Auth0 | [Repo](https://github.com/NemriSaif/StonkMarket) &middot; [Case study](https://saifnemri.me/work/stonk-market) |
-| **GymManagement** | Gym management with a React Native member app and a React admin dashboard. | React Native, React, Node.js, PostgreSQL | [Repo](https://github.com/NemriSaif/GymManagement) &middot; [Case study](https://saifnemri.me/work/gym-management) |
-| **Health360** | Cross-platform health assistant for elderly users with an AI chatbot and OCR. | Flutter, Swift, Kotlin, NestJS | [Repo](https://github.com/NemriSaif/PDM_Health360) &middot; [Case study](https://saifnemri.me/work/health360) |
+| **Meteor Mob** | A tower defense game for the browser with huge crowds, six worlds and falling stars that you aim yourself. | TypeScript, Three.js, GLSL | [Play](https://saifnemri.me/play/meteor-mob/index.html) &middot; [Case study](https://saifnemri.me/work/meteor-mob) |
+| **CodeSage** | A web app that analyzes a GitHub repository from its URL: tech stack, health score, and quality and security checks. A Gemini chat answers questions about the code. | Next.js, TypeScript, Tailwind CSS, Gemini | [Repo](https://github.com/NemriSaif/CodeSage) &middot; [Case study](https://saifnemri.me/work/codesage) |
+| **JninaTech** | A web app for companies that run work sites: sites, employees, vehicles, stock and orders, with a dashboard for each role. The main lists stay readable offline. | Next.js, NestJS, MongoDB, PWA | [Repo](https://github.com/NemriSaif/PWA) &middot; [Case study](https://saifnemri.me/work/jninatech) |
+| **Echto** | My personal side project: an app for people who lose weight with a GLP-1 injection, with a dashboard for their doctor. A working prototype, not released yet. | React Native, Expo, FHIR, Bluetooth LE | [Case study](https://saifnemri.me/work/echto) |
+| **GymManagement** | Gym management with a React Native member app and a React admin dashboard. | React Native, React, Node.js, PostgreSQL | [Repo](https://github.com/NemriSaif/GymManagement) |
+| **EduConnect** | Mobile education platform with AI recommendations and blockchain credential verification. | React Native, Node.js, MongoDB | [Repo](https://github.com/NemriSaif/educonnect) |
+| **StonkMarket** | Meme-investment platform with community voting and JWT/Auth0 auth. | MERN, JWT, Auth0 | [Repo](https://github.com/NemriSaif/StonkMarket) |
+| **Health360** | Cross-platform health assistant for elderly users with an AI chatbot and OCR. | Flutter, Swift, Kotlin, NestJS | [Repo](https://github.com/NemriSaif/PDM_Health360) |
 
 ### At ACTIMI (private repos)
 
